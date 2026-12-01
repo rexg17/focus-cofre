@@ -1,4 +1,4 @@
-# Focus Cofre
+# Focus Cofre: local-first personal finance app
 
 🌐 **English** · [Português (BR)](README.pt-BR.md) · [Español](README.es.md)
 
@@ -17,9 +17,9 @@ income) and talks to you about your own numbers, without sending your data to th
 Most finance apps are good-looking spreadsheets: they show the past and leave the decision to you.
 Focus Cofre tries to answer the question that matters: **"what should I do with my money this month?"**
 
-The usage profile that shaped the design: someone employed in Spain (income in euros) with side income from a Brazilian
-sole-proprietor company (MEI, in reais), a debt to pay off, an emergency fund to build, and a content channel that is
-not monetized yet. That produced real requirements: several currencies, taxes in two countries and irregular income.
+The reference scenario that shaped the design: income in one currency with side income in another, goals that
+compete with each other and irregular earnings. That produced real requirements: several currencies, tax rules for
+Spain and the Brazilian MEI regime, and plans that cope with uneven income.
 
 ## What it does
 
@@ -111,3 +111,6 @@ About 2,700 lines of production code (Python ~900, JavaScript ~1,700) and ~650 l
 ## License
 
 [MIT](LICENSE).
+
+## Author
+[Rhuan Kheviny](https://github.com/rexg17) · [LinkedIn](https://www.linkedin.com/in/rhuan-kheviny-0a5450179)

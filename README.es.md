@@ -1,4 +1,4 @@
-# Focus Cofre
+# Focus Cofre: app de finanzas personales que funciona en tu ordenador
 
 🌐 [English](README.md) · [Português (BR)](README.pt-BR.md) · **Español**
 
@@ -17,10 +17,9 @@ ingresos extra) y conversa contigo sobre tus propias cifras, sin enviar tus dato
 La mayoría de las apps de finanzas son hojas de cálculo bonitas: muestran el pasado y te dejan la decisión a ti.
 Focus Cofre intenta responder a la pregunta que importa: **«¿qué hago con mi dinero este mes?»**
 
-El perfil de uso que guio el diseño: una persona empleada en España (ingresos en euros), con ingresos extra de una
-microempresa individual brasileña (MEI, en reales), una deuda por saldar, un fondo de emergencia por formar y un canal
-de contenido que aún no está monetizado. De ahí salieron requisitos reales: varias monedas, impuestos de dos países e
-ingresos irregulares.
+El escenario de referencia que guio el diseño: ingresos en una moneda con ingresos extra en otra, metas que
+compiten por el mismo dinero e ingresos irregulares. De ahí salieron requisitos reales: varias monedas, normas
+fiscales de España y del régimen MEI de Brasil, y planes que soportan ingresos desiguales.
 
 ## Qué hace
 
@@ -112,3 +111,6 @@ Unas 2.700 líneas de código de producción (Python ~900, JavaScript ~1.700) y 
 ## Licencia
 
 [MIT](LICENSE).
+
+## Autor
+[Rhuan Kheviny](https://github.com/rexg17) · [LinkedIn](https://www.linkedin.com/in/rhuan-kheviny-0a5450179)
